@@ -1,0 +1,84 @@
+/* ========================================
+   File: StudentID-Mall.css
+   External Stylesheet for Future Mall
+   ======================================== */
+
+/* ----------------------------------------
+   Requirement 1: Change background color
+   Using a soft gray for a clean look.
+---------------------------------------- */
+body {
+    background-color: #a3b0fd;
+    /* Requirement 3: Change font family */
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+/* Main container to center and style the content */
+.container {
+    max-width: 800px;
+    width: 100%;
+    background-color: #5680d4;
+    padding: 30px 40px;
+    border-radius: 16px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+    box-sizing: border-box;
+}
+
+/* ----------------------------------------
+   Requirement 2: Change color of H1 heading
+   Using a professional deep blue.
+---------------------------------------- */
+h1 {
+    color: #0a5185;
+    text-align: center;
+    border-bottom: 3px solid #0a3d62;
+    padding-bottom: 12px;
+    margin-top: 5px;
+}
+
+/* Style for the introduction paragraph */
+p {
+    font-size: 1.05rem;
+    line-height: 1.7;
+    color: #16188a;
+    text-align: center;
+}
+
+/* Style for the shops list */
+ul {
+    list-style-type: disc;
+    padding-left: 40px;
+    font-size: 1.05rem;
+    line-height: 2;
+    color: #608cad;
+}
+
+/* Style for the logo image */
+.logo {
+    display: block;
+    margin: 25px auto 10px auto;
+    max-width: 200px;
+    width: 50%;
+    height: auto;
+    border: 2px solid #e0e0e0;
+    border-radius: 12px;
+    padding: 6px;
+    background-color: #9fe3f8;
+}
+
+/* Optional footer styling */
+.footer-note {
+    margin-top: 25px;
+    font-size: 0.85rem;
+    color: #888888;
+    text-align: center;
+    border-top: 1px solid #eaeaea;
+    padding-top: 15px;
+}
